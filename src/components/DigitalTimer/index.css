@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+.bg-container {
+  min-height: 100vh;
+  background: linear-gradient(to right, #cffcf1, #defafe);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-heading {
+  text-align: center;
+  color: #0f172a;
+  margin-bottom: 40px;
+}
+
+.timer-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/digital-timer-elapsed-bg.png');
+  background-size: cover;
+  background-position: center;
+  width: 550px;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-right:50px;
+}
+
+/* Timer Circle */
+.show-time-container {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.timer {
+  font-size: 48px;
+  color: #00d9f5;
+  margin: 0;
+}
+
+.status {
+  margin-top: 8px;
+  text-align: center;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+/* Buttons Section */
+.show-buttons-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.toggle-buttons-container {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.button {
+  background-color: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+}
+
+.btn-img {
+  width: 24px;
+  margin-right: 8px;
+}
+
+.btn-text {
+  font-size: 18px;
+  color: #1e293b;
+}
+
+/* Timer Limit Section */
+.count-button-container {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.count-button-container button {
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  background-color: #00d9f5;
+  border-radius: 6px;
+  border: none;
+  color: #1e293b;
+}
+
+.count {
+  width: 60px;
+  text-align: center;
+  padding: 6px 0;
+  background-color: #cffcf1;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: 600;
+}
